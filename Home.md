@@ -107,87 +107,87 @@ Welcome to the escher-cms wiki!
     * <et:pages:title>
     * <et:pages:url> 
 * Tags for Working with Child Pages
-    <et:children:child>
-    <et:children:count>
-    <et:children:each>
-    <et:children:first>
-    <et:children:if_first>
-    <et:children:if_last>
-    <et:children:last> 
+    * <et:children:child>
+    * <et:children:count>
+    * <et:children:each>
+    * <et:children:first>
+    * <et:children:if_first>
+    * <et:children:if_last>
+    * <et:children:last> 
 * Tags for Working with Sibling Pages
-    <et:siblings:count>
-    <et:siblings:each>
-    <et:siblings:if_first>
-    <et:siblings:if_last>
-    <et:siblings:next>
-    <et:siblings:previous> 
+    * <et:siblings:count>
+    * <et:siblings:each>
+    * <et:siblings:if_first>
+    * <et:siblings:if_last>
+    * <et:siblings:next>
+    * <et:siblings:previous> 
 * Tags for Working with Blocks
-    <et:blocks:block>
-    <et:blocks:content>
-    <et:blocks:count>
-    <et:blocks:each>
-    <et:blocks:if_block>
-    <et:blocks:if_category>
-    <et:blocks:if_first>
-    <et:blocks:if_last>
-    <et:blocks:name>
-    <et:blocks:title> 
+    * <et:blocks:block>
+    * <et:blocks:content>
+    * <et:blocks:count>
+    * <et:blocks:each>
+    * <et:blocks:if_block>
+    * <et:blocks:if_category>
+    * <et:blocks:if_first>
+    * <et:blocks:if_last>
+    * <et:blocks:name>
+    * <et:blocks:title> 
 * Tags for Working with Images
-    <et:images:alt>
-    <et:images:count>
-    <et:images:each>
-    <et:images:height>
-    <et:images:if_category>
-    <et:images:if_first>
-    <et:images:if_last>
-    <et:images:image>
-    <et:images:title>
-    <et:images:url>
-    <et:images:width> 
+    * <et:images:alt>
+    * <et:images:count>
+    * <et:images:each>
+    * <et:images:height>
+    * <et:images:if_category>
+    * <et:images:if_first>
+    * <et:images:if_last>
+    * <et:images:image>
+    * <et:images:title>
+    * <et:images:url>
+    * <et:images:width> 
 * Tags for Working with Files
-    <et:files:anchor>
-    <et:files:count>
-    <et:files:description>
-    <et:files:each>
-    <et:files:file>
-    <et:files:if_category>
-    <et:files:if_first>
-    <et:files:if_last>
-    <et:files:name>
-    <et:files:size>
-    <et:files:status>
-    <et:files:title>
-    <et:files:url> 
+    * <et:files:anchor>
+    * <et:files:count>
+    * <et:files:description>
+    * <et:files:each>
+    * <et:files:file>
+    * <et:files:if_category>
+    * <et:files:if_first>
+    * <et:files:if_last>
+    * <et:files:name>
+    * <et:files:size>
+    * <et:files:status>
+    * <et:files:title>
+    * <et:files:url> 
 * Tags for Working with Links
-    <et:links:anchor>
-    <et:links:count>
-    <et:links:description>
-    <et:links:each>
-    <et:links:if_category>
-    <et:links:if_first>
-    <et:links:if_here>
-    <et:links:if_last>
-    <et:links:if_selected>
-    <et:links:link>
-    <et:links:name>
-    <et:links:title>
-    <et:links:url> 
+    * <et:links:anchor>
+    * <et:links:count>
+    * <et:links:description>
+    * <et:links:each>
+    * <et:links:if_category>
+    * <et:links:if_first>
+    * <et:links:if_here>
+    * <et:links:if_last>
+    * <et:links:if_selected>
+    * <et:links:link>
+    * <et:links:name>
+    * <et:links:title>
+    * <et:links:url> 
 * Tags for Working with Categories
-    <et:categories:anchor>
-    <et:categories:category>
-    <et:categories:children>
-    <et:categories:count>
-    <et:categories:each>
-    <et:categories:id>
-    <et:categories:if_first>
-    <et:categories_if_has:child>
-    <et:categories:if_here>
-    <et:categories:if_last>
-    <et:categories:if_selected>
-    <et:categories:name>
-    <et:categories:title>
-    <et:categories:url>
-    <et:categories:used> 
+    * <et:categories:anchor>
+    * <et:categories:category>
+    * <et:categories:children>
+    * <et:categories:count>
+    * <et:categories:each>
+    * <et:categories:id>
+    * <et:categories:if_first>
+    * <et:categories_if_has:child>
+    * <et:categories:if_here>
+    * <et:categories:if_last>
+    * <et:categories:if_selected>
+    * <et:categories:name>
+    * <et:categories:title>
+    * <et:categories:url>
+    * <et:categories:used> 
 * Tags for Working with Design Elements
     <et:design:image>
     <et:design:script>
