@@ -15,58 +15,58 @@ Welcome to the escher-cms wiki!
     * [<et:ns:siblings&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETNSSiblings.md)
     * [<et:ns:user&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETNSUser.md)
 * Core Tags
-    <et:core:base_url>
-    <et:core:block>
-    <et:core:breadcrumbs>
-    <et:core:cache>
-    <et:core:capitalize>
-    <et:core:category>
-    <et:core:count_magic>
-    <et:core:cycle>
-    <et:core:date>
-    <et:core:discard>
-    <et:core:downcase>
-    <et:core:error_code>
-    <et:core:error_message>
-    <et:core:error_status>
-    <et:core:escape_html>
-    <et:core:exit>
-    <et:core:file>
-    <et:core:hide>
-    <et:core:if_debug>
-    <et:core:if_development>
-    <et:core:if_different>
-    <et:core:if_empty>
-    <et:core:if_false>
-    <et:core:if_magic>
-    <et:core:if_maintenance>
-    <et:core:if_match>
-    <et:core:if_not_empty>
-    <et:core:if_pref>
-    <et:core:if_production>
-    <et:core:if_send_email>
-    <et:core:if_staging>
-    <et:core:if_true>
-    <et:core:if_var>
-    <et:core:image>
-    <et:core:inc_var>
-    <et:core:index>
-    <et:core:link>
-    <et:core:magic>
-    <et:core:option>
-    <et:core:random>
-    <et:core:redirect>
-    <et:core:repeat>
-    <et:core:replace>
-    <et:core:scope>
-    <et:core:server_protocol>
-    <et:core:site_name>
-    <et:core:site_slogan>
-    <et:core:site_url>
-    <et:core:slice>
-    <et:core:trim>
-    <et:core:upcase>
-    <et:core:var> 
+    * [<et:core:base_url&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreBaseURL.md)
+    * [<et:core:block&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreBlock.md)
+    * [<et:core:breadcrumbs&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreBreadcrumbs.md)
+    * [<et:core:cache&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreCache.md)
+    * [<et:core:capitalize&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreCapitalize.md)
+    * [<et:core:category&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreCategory.md)
+    * [<et:core:count_magic&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreCountMagic.md)
+    * [<et:core:cycle&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreCycle.md)
+    * [<et:core:date&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreDate.md)
+    * [<et:core:discard&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreDiscard.md)
+    * [<et:core:downcase&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreDowncase.md)
+    * [<et:core:error_code&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreErrorCode.md)
+    * [<et:core:error_message&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreErrorMessage.md)
+    * [<et:core:error_status&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreErrorStatus.md)
+    * [<et:core:escape_html&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreEscapeHtml.md)
+    * <et:core:exit>
+    * [<et:core:file&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreFile.md)
+    * [<et:core:hide&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreHide.md)
+    * [<et:core:if_debug&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreIfDebug.md)
+    * [<et:core:if_development&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreIfDevelopment.md)
+    * <et:core:if_different>
+    * <et:core:if_empty>
+    * <et:core:if_false>
+    * <et:core:if_magic>
+    * [<et:core:if_maintenance&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreIfMaintenance.md)
+    * <et:core:if_match>
+    * <et:core:if_not_empty>
+    * <et:core:if_pref>
+    * [<et:core:if_production&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreIfProduction.md)
+    * <et:core:if_send_email>
+    * [<et:core:if_staging&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreIfStaging.md)
+    * <et:core:if_true>
+    * <et:core:if_var>
+    * [<et:core:image&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreImage.md)
+    * <et:core:inc_var>
+    * [<et:core:index&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreIndex.md)
+    * [<et:core:link&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreLink.md)
+    * <et:core:magic>
+    * <et:core:option>
+    * <et:core:random>
+    * <et:core:redirect>
+    * [<et:core:repeat&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreRepeat.md)
+    * <et:core:replace>
+    * <et:core:scope>
+    * <et:core:server_protocol>
+    * [<et:core:site_name&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreSiteName.md)
+    * [<et:core:site_slogan&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreSiteSlogan.md)
+    * [<et:core:site_url&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreSiteURL.md)
+    * <et:core:slice>
+    * [<et:core:trim&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreTrim.md)
+    * [<et:core:upcase&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreUpcase.md)
+    * <et:core:var> 
 * Tags for Working with Pages
     <et:pages:anchor>
     <et:pages:author>
