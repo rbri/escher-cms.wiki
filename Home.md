@@ -189,84 +189,85 @@ Welcome to the escher-cms wiki!
     * <et:categories:url>
     * <et:categories:used> 
 * Tags for Working with Design Elements
-    <et:design:image>
-    <et:design:script>
-    <et:design:snippet>
-    <et:design:style>
-    <et:design:yield> 
+    * <et:design:image>
+    * <et:design:script>
+    * <et:design:snippet>
+    * <et:design:style>
+    * <et:design:yield> 
 * Miscellaneous Tags
+    * [<et:phone:home&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETPhoneHome.md)
     <et:phone:home> 
 * Archive Plugin Tags
-    <et:ns:archives>
-    <et:archives:if_index>
-    <et:archives:count>
-    <et:archives:first>
-    <et:archives:last>
-    <et:archives:each>
-    <et:archives:page>
-    <et:archives:if_first>
-    <et:archives:if_last>
-    <et:archives:dates_each>
-    <et:archives:date>
-    <et:archives:date_if_first>
-    <et:archives:date_if_last> 
+    * <et:ns:archives>
+    * <et:archives:if_index>
+    * <et:archives:count>
+    * <et:archives:first>
+    * <et:archives:last>
+    * <et:archives:each>
+    * <et:archives:page>
+    * <et:archives:if_first>
+    * <et:archives:if_last>
+    * <et:archives:dates_each>
+    * <et:archives:date>
+    * <et:archives:date_if_first>
+    * <et:archives:date_if_last> 
 * Comment Plugin Tags
-    <et:ns:comments>
-    <et:comments:if_enabled>
-    <et:comments:if_comments>
-    <et:comments:count>
-    <et:comments:each>
-    <et:comments:content>
-    <et:comments:author>
-    <et:comments:email>
-    <et:comments:web>
-    <et:comments:date>
-    <et:comments:if_add_comment> 
+    * <et:ns:comments>
+    * <et:comments:if_enabled>
+    * <et:comments:if_comments>
+    * <et:comments:count>
+    * <et:comments:each>
+    * <et:comments:content>
+    * <et:comments:author>
+    * <et:comments:email>
+    * <et:comments:web>
+    * <et:comments:date>
+    * <et:comments:if_add_comment> 
 * Cookie Plugin Tags
-    <et:ns:cookie>
-    <et:cookie:if_cookie>
-    <et:cookie:cookie>
-    <et:cookie:setcookie> 
+    * <et:ns:cookie>
+    * <et:cookie:if_cookie>
+    * <et:cookie:cookie>
+    * <et:cookie:setcookie> 
 * Filter Plugin Tags
-    <et:ns:convertlinebreaks>
-    <et:convertlinebreaks:filter>
-    <et:ns:htmlawed>
-    <et:htmlawed:filter>
-    <et:ns:markdown>
-    <et:markdown:filter>
-    <et:ns:smartypants>
-    <et:smartypants:filter>
-    <et:ns:textile>
-    <et:textile:filter>
-    <et:ns:tidy>
-    <et:tidy:filter> 
+    * <et:ns:convertlinebreaks>
+    * <et:convertlinebreaks:filter>
+    * <et:ns:htmlawed>
+    * <et:htmlawed:filter>
+    * <et:ns:markdown>
+    * <et:markdown:filter>
+    * <et:ns:smartypants>
+    * <et:smartypants:filter>
+    * <et:ns:textile>
+    * <et:textile:filter>
+    * <et:ns:tidy>
+    * <et:tidy:filter> 
 * Form Plugin Tags
-    <et:ns:form>
-    <et:form:open>
-    <et:form:if_open>
-    <et:form:value>
-    <et:form:if_value>
-    <et:form:error>
-    <et:form:if_error>
-    <et:form:hidden>
-    <et:form:text>
-    <et:form:password>
-    <et:form:textarea>
-    <et:form:select>
-    <et:form:radio>
-    <et:form:checkbox>
-    <et:form:button>
-    <et:form:submit>
-    <et:form:email>
-    <et:form:phone>
-    <et:form:zip>
-    <et:form:date>
-    <et:form:state> 
+    * <et:ns:form>
+    * <et:form:open>
+    * <et:form:if_open>
+    * <et:form:value>
+    * <et:form:if_value>
+    * <et:form:error>
+    * <et:form:if_error>
+    * <et:form:hidden>
+    * <et:form:text>
+    * <et:form:password>
+    * <et:form:textarea>
+    * <et:form:select>
+    * <et:form:radio>
+    * <et:form:checkbox>
+    * <et:form:button>
+    * <et:form:submit>
+    * <et:form:email>
+    * <et:form:phone>
+    * <et:form:zip>
+    * <et:form:date>
+    * <et:form:state> 
 * Pagination Plugin Tags
-    <et:ns:pagination>
-    <et:pagination:page_num>
-    <et:pagination:prev_link>
-    <et:pagination:next_link>
-    <et:pagination:page_list> 
+    * <et:ns:pagination>
+    * <et:pagination:page_num>
+    * <et:pagination:prev_link>
+    * <et:pagination:next_link>
+    * <et:pagination:page_list> 
 * reCaptcha Plugin Tags
-    <et:form:recaptcha> 
+    * <et:form:recaptcha> 
