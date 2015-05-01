@@ -68,44 +68,44 @@ Welcome to the escher-cms wiki!
     * [<et:core:upcase&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETCoreUpcase.md)
     * <et:core:var> 
 * Tags for Working with Pages
-    <et:pages:anchor>
-    <et:pages:author>
-    <et:pages:breadcrumb>
-    <et:pages:categories_each>
-    <et:pages:content>
-    <et:pages:count>
-    <et:pages:date>
-    <et:pages:each>
-    <et:pages:editor>
-    <et:pages:find>
-    <et:pages:first>
-    <et:pages:grand_parent>
-    <et:pages:great_grand_parent>
-    <et:pages:if_category>
-    <et:pages:if_children>
-    <et:pages:if_content>
-    <et:pages:if_first>
-    <et:pages:if_here>
-    <et:pages:if_last>
-    <et:pages:if_page>
-    <et:pages:if_parent>
-    <et:pages:if_selected>
-    <et:pages:if_siblings>
-    <et:pages:if_url>
-    <et:pages:last>
-    <et:pages:level>
-    <et:pages:meta>
-    <et:pages:page>
-    <et:pages:pagelink>
-    <et:pages:parent>
-    <et:pages:permlink>
-    <et:pages:permurl>
-    <et:pages:position>
-    <et:pages:self>
-    <et:pages:slug>
-    <et:pages:status>
-    <et:pages:title>
-    <et:pages:url> 
+    * <et:pages:anchor>
+    * <et:pages:author>
+    * <et:pages:breadcrumb>
+    * <et:pages:categories_each>
+    * <et:pages:content>
+    * <et:pages:count>
+    * <et:pages:date>
+    * <et:pages:each>
+    * <et:pages:editor>
+    * <et:pages:find>
+    * <et:pages:first>
+    * <et:pages:grand_parent>
+    * <et:pages:great_grand_parent>
+    * <et:pages:if_category>
+    * <et:pages:if_children>
+    * [<et:pages:if_content&gt;](https://github.com/rbri/escher-cms/blob/wiki/ETPagesIfContent.md)
+    * <et:pages:if_first>
+    * <et:pages:if_here>
+    * <et:pages:if_last>
+    * <et:pages:if_page>
+    * <et:pages:if_parent>
+    * <et:pages:if_selected>
+    * <et:pages:if_siblings>
+    * <et:pages:if_url>
+    * <et:pages:last>
+    * <et:pages:level>
+    * <et:pages:meta>
+    * <et:pages:page>
+    * <et:pages:pagelink>
+    * <et:pages:parent>
+    * <et:pages:permlink>
+    * <et:pages:permurl>
+    * <et:pages:position>
+    * <et:pages:self>
+    * <et:pages:slug>
+    * <et:pages:status>
+    * <et:pages:title>
+    * <et:pages:url> 
 * Tags for Working with Child Pages
     <et:children:child>
     <et:children:count>
